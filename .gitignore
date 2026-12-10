@@ -1,0 +1,20 @@
+
+# Wireshark packet capture files
+*.pcap
+*.pcapng
+*.cap
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# VS Code workspace settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc

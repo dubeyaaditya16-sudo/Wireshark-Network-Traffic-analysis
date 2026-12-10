@@ -1,0 +1,28 @@
+# Practical 02: DNS Traffic Analysis Using Wireshark
+
+## Aim
+To analyze DNS queries and responses using Wireshark.
+
+## Display Filter
+`dns`
+
+## Procedure
+1. Open the captured packet file in Wireshark.
+2. Enter the `dns` display filter.
+3. Select a DNS query packet.
+4. Examine the requested domain name.
+5. Select a DNS response packet.
+6. Observe the response information.
+7. Examine the UDP and DNS protocol details.
+
+## Observations
+- DNS query and response packets were identified.
+- DNS communication was observed over UDP port 53.
+- Domain names such as accounts.google.com and ctldl.windowsupdate.com appeared in the captured traffic.
+- Source and destination IP addresses were visible.
+
+## Screenshot
+![DNS Analysis](../screenshots/02_DNS_Analysis.png)
+
+## Result
+Successfully identified and analyzed DNS queries and responses.

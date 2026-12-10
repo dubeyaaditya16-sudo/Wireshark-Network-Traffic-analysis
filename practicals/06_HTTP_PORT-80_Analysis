@@ -1,0 +1,29 @@
+# Practical 06: HTTP Traffic Analysis Using Wireshark
+
+## Aim
+To examine network traffic associated with port 80 and understand HTTP communication.
+
+## Display Filter
+`tcp.port == 80 || udp.port == 80`
+
+## Procedure
+1. Open Wireshark.
+2. Apply the display filter.
+3. Observe the displayed packets.
+4. Identify TCP connection establishment packets.
+5. Examine the HTTP request.
+6. Examine the HTTP response.
+7. Observe connection termination packets.
+
+## Observations
+- TCP communication involving port 80 was observed.
+- SYN, SYN-ACK and ACK packets were visible.
+- An HTTP GET request was identified.
+- An HTTP 304 Not Modified response was observed.
+- FIN and ACK packets were also visible.
+
+## Screenshot
+![HTTP Port 80 Analysis](../screenshots/06_HTTP_PORT-80_Analysis.png)
+
+## Result
+Successfully examined HTTP communication over TCP port 80

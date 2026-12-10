@@ -1,0 +1,47 @@
+# Practical 05: UDP Traffic Analysis Using Wireshark
+
+## Aim
+To capture and analyze User Datagram Protocol (UDP) packets using Wireshark and understand UDP communication.
+
+## Display Filter
+`udp`
+
+## Procedure
+1. Open Wireshark on Windows 11.
+2. Select the active Wi-Fi network interface.
+3. Start packet capture.
+4. Generate network traffic or DNS requests.
+5. Enter the `udp` display filter.
+6. Select a UDP packet from the packet list.
+7. Expand the User Datagram Protocol section.
+8. Examine the source and destination ports.
+9. Observe UDP length and checksum information.
+10. Stop the capture and save the results.
+
+## Observations
+- UDP packets were identified in the captured network traffic.
+- Source and destination port numbers were examined.
+- UDP packet length and checksum fields were inspected.
+- DNS communication using UDP port 53 was observed.
+- UDP uses connectionless communication.
+- No connection establishment process is required before UDP data transmission.
+
+## Additional Display Filters
+
+**Display all UDP packets:**
+`udp`
+
+**Display UDP packets using port 53:**
+`udp.port == 53`
+
+**Display UDP packets with source port 53:**
+`udp.srcport == 53`
+
+## Screenshot
+![UDP Analysis](../screenshots/05_UDP_Analysis.png)
+
+## Result
+Successfully captured and analyzed UDP packets using Wireshark and understood the basic structure and characteristics of UDP communication.
+
+## Conclusion
+This practical provided hands-on experience in analyzing UDP traffic using Wireshark. It helped in understanding UDP packet structure, port numbers and connectionless communication in computer networks.

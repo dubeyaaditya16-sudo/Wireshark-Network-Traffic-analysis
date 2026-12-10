@@ -1,0 +1,28 @@
+# Practical 04: TCP Traffic Analysis Using Wireshark
+
+## Aim
+To examine TCP communication and understand TCP flags.
+
+## Display Filter
+`tcp`
+
+## Procedure
+1. Open Wireshark.
+2. Enter the `tcp` display filter.
+3. Select a TCP packet.
+4. Expand Transmission Control Protocol.
+5. Examine source and destination ports.
+6. Observe TCP flags such as SYN, ACK and FIN.
+7. Examine packet sequence and acknowledgment information.
+
+## Observations
+- TCP communication was identified.
+- SYN and ACK flags were observed.
+- FIN and ACK packets were visible.
+- Wireshark displayed retransmission and duplicate ACK indications in the capture.
+
+## Screenshot
+![TCP Analysis](../screenshots/04_TCP_Analysis.png)
+
+## Result
+Successfully analyzed TCP packets and examined TCP communication flags.

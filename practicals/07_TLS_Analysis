@@ -1,0 +1,29 @@
+# Practical 07: TLS Traffic Analysis Using Wireshark
+
+## Aim
+To examine TLS communication and understand encrypted network traffic.
+
+## Display Filter
+`tls`
+
+## Procedure
+1. Open Wireshark.
+2. Apply the `tls` display filter.
+3. Identify TLS packets.
+4. Observe Client Hello packets where available.
+5. Examine TLS version information.
+6. Identify encrypted application data.
+7. Observe the packet information.
+
+## Observations
+- TLS 1.2 and TLS 1.3 packets were observed.
+- Client Hello packets were identified.
+- Encrypted application data was visible.
+- QUIC traffic was also present in the filtered capture.
+- Application payloads were not displayed as ordinary readable HTTP content.
+
+## Screenshot
+![TLS Analysis](../screenshots/07_TLS_Analysis.png)
+
+## Result
+Successfully examined TLS traffic and understood the role of encryption in network communication.

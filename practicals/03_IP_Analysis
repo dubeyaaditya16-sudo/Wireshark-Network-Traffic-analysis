@@ -1,0 +1,28 @@
+# Practical 03: IP Address Analysis Using Wireshark
+
+## Aim
+To identify and examine source and destination IP addresses.
+
+## Display Filter
+`ip.addr`
+
+## Procedure
+1. Open Wireshark.
+2. Enter the `ip.addr` display filter.
+3. Select an IPv4 packet.
+4. Expand the Internet Protocol Version 4 section.
+5. Observe the source IP address.
+6. Observe the destination IP address.
+7. Examine additional IP header information.
+
+## Observations
+- Source IP: 10.212.117.36
+- Destination IP: 10.212.117.156
+- IPv4 packet information was visible.
+- DNS packets were also present in the filtered results.
+
+## Screenshot
+![IP Analysis](../screenshots/03_IP_Analysis.png)
+
+## Result
+Successfully identified and examined IPv4 addresses in captured network traffic.
