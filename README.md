@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Wireshark Network Traffic Analysis
 
 ![Wireshark](https://img.shields.io/badge/Tool-Wireshark-blue)
@@ -80,3 +81,7 @@ This project was conducted for educational purposes using authorized network tra
 
 ## Author
 Aditya Dubey (Cybersecurity and Network Security Learner).
+=======
+# Wireshark-Network-Traffic-analysis
+Wireshark Network Traffic Analysis is a cybersecurity and computer networking project that focuses on capturing, monitoring, and analysing network traffic to understand how data travels between devices over a network. 
+>>>>>>> d37d847872c5e60e01a72939f3d4e4c4810e6e69
